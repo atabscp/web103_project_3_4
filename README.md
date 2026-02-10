@@ -1,6 +1,6 @@
 # WEB103 Project 3 - *Full Stack App*
 
-Submitted by: **Dosbol Aliev**
+Submitted by:
 
 About this web app: **Create Website which has Back-end and front-end**
 
